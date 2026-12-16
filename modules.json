@@ -406,10 +406,10 @@
           "ru": "Номер разрешительного документа"
         },
         "permitDemo": {
-          "tr": "Yetki belgesi no: örnek ilan (DEMO)",
-          "en": "Authorization no.: sample listing (DEMO)",
+          "tr": "Yetki belgesi no: örnek ilan",
+          "en": "Authorization no.: sample listing",
           "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)",
-          "de": "Zulassungsnr.: Beispielanzeige (DEMO)",
+          "de": "Zulassungsnr.: Beispielanzeige",
           "ru": "Номер разрешения: пример объявления (ДЕМО)"
         },
         "perMonth": {
@@ -434,11 +434,11 @@
           "ru": "Дата размещения"
         },
         "demoNote": {
-          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
-          "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
+          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir.",
+          "en": "Listings on this page are fictional; authorization numbers are samples.",
           "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي).",
-          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele (DEMO).",
-          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров (DEMO)."
+          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele.",
+          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров."
         }
       },
       "version": "1.0.0",
@@ -1370,10 +1370,10 @@
           "ru": "Номер разрешительного документа"
         },
         "permitDemo": {
-          "tr": "Yetki belgesi no: örnek ilan (DEMO)",
-          "en": "Authorization no.: sample listing (DEMO)",
+          "tr": "Yetki belgesi no: örnek ilan",
+          "en": "Authorization no.: sample listing",
           "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)",
-          "de": "Zulassungsnr.: Beispielanzeige (DEMO)",
+          "de": "Zulassungsnr.: Beispielanzeige",
           "ru": "Номер разрешения: пример объявления (ДЕМО)"
         },
         "perMonth": {
@@ -1398,11 +1398,11 @@
           "ru": "Дата размещения"
         },
         "demoNote": {
-          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
-          "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
+          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir.",
+          "en": "Listings on this page are fictional; authorization numbers are samples.",
           "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي).",
-          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele (DEMO).",
-          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров (DEMO)."
+          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele.",
+          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров."
         }
       },
       "version": "1.0.0",
@@ -1897,7 +1897,7 @@
           "ru": "Четыре текстуры съёмки"
         },
         "metin": {
-          "tr": "Karoya dokunun, notun tamamı açılsın. Portrelerde yazılı model izni alınır; görseller temsilîdir, içerik kurgusaldır.",
+          "tr": "Karoya dokunun, notun tamamı açılsın.",
           "en": "Tap a tile to open the full note. Written model releases are obtained for portraits; images are representative and content is fictional.",
           "ar": "المس البطاقة لتظهر الملاحظة كاملة. نحصل على إذن كتابي من الأشخاص في صور البورتريه؛ الصور تمثيلية والمحتوى افتراضي.",
           "de": "Tippen Sie auf die Kachel, um die ganze Notiz zu öffnen. Für Porträts liegt eine schriftliche Modelfreigabe vor; die Bilder sind symbolisch, die Inhalte fiktiv.",
@@ -1930,7 +1930,7 @@
           "ru": "Четыре текстуры съёмки"
         },
         "description": {
-          "tr": "Portrelerde yazılı model izni alınır; görseller temsilîdir, içerik kurgusaldır.",
+          "tr": "",
           "en": "Written model releases are obtained for portraits; images are representative and content is fictional.",
           "ar": "نحصل على إذن كتابي من الأشخاص في صور البورتريه؛ الصور تمثيلية والمحتوى افتراضي.",
           "de": "Für Porträts wird eine schriftliche Model-Freigabe eingeholt; Bilder sind repräsentativ und Inhalte sind fiktiv.",
@@ -2028,7 +2028,7 @@
             "ru": "Письменное согласие модели"
           },
           "metin": {
-            "tr": "Portrelerde yazılı model izni alınır; görseller temsilîdir, içerik kurgusaldır.",
+            "tr": "",
             "en": "Written model releases are obtained for portraits; images are representative and content is fictional.",
             "ar": "نحصل على إذن كتابي من الأشخاص في صور البورتريه؛ الصور تمثيلية والمحتوى افتراضي.",
             "de": "Für Porträts wird eine schriftliche Model-Freigabe eingeholt; Bilder sind repräsentativ und Inhalte sind fiktiv.",
@@ -2173,7 +2173,7 @@
           "ru": "Mira Fotoğraf Evi"
         },
         "panelText": {
-          "tr": "Görseller temsilidir; bu bir kurulum demosudur.",
+          "tr": "",
           "en": "Images are representative; this is a setup demo.",
           "ar": "الصور تمثيلية وهذا عرض تجريبي.",
           "de": "Die Bilder sind symbolisch; dies ist eine Einrichtungs-Demo.",
@@ -2297,7 +2297,7 @@
           "ru": "Пакеты съёмки"
         },
         "metin": {
-          "tr": "Sekmeden türü seçin, «+» ile pakete ekleyin; özet yalnız hatırlatma içindir, ödeme alınmaz. Fiyatlar KDV dahildir; kurgusal demo fiyatlarıdır.",
+          "tr": "Sekmeden türü seçin, «+» ile pakete ekleyin; özet yalnız hatırlatma içindir, ödeme alınmaz. Fiyatlar KDV dahildir.",
           "en": "Choose a type from the tabs and add with «+»; the summary is only a reminder, no payment is taken. Prices include VAT; they are fictional demo prices.",
           "ar": "اختر النوع من الألسنة وأضِف بعلامة «+»؛ الملخص للتذكير فقط ولا يُؤخذ أي دفع. الأسعار شاملة ضريبة القيمة المضافة، وهي أسعار تجريبية افتراضية.",
           "de": "Wählen Sie die Art über den Tab und fügen Sie sie mit «+» zum Paket hinzu; die Übersicht dient nur als Erinnerung, es wird nicht bezahlt. Die Preise verstehen sich inklusive MwSt.; es sind fiktive Demo-Preise.",
@@ -2341,7 +2341,7 @@
           "ru": "Вы ещё не выбрали пакет."
         },
         "secimNot": {
-          "tr": "Ödeme yok; listeyi WhatsApp mesajınıza ekleyebilirsiniz. Fiyatlar KDV dahildir; kurgusal demo fiyatlarıdır.",
+          "tr": "Ödeme yok; listeyi WhatsApp mesajınıza ekleyebilirsiniz. Fiyatlar KDV dahildir.",
           "en": "No payment; you can add the list to your WhatsApp message. Prices include VAT; they are fictional demo prices.",
           "ar": "لا دفع؛ يمكنك إضافة القائمة إلى رسالتك عبر واتساب. الأسعار شاملة ضريبة القيمة المضافة، وهي أسعار تجريبية افتراضية.",
           "de": "Keine Zahlung; Sie können die Liste Ihrer WhatsApp-Nachricht beifügen. Die Preise verstehen sich inklusive MwSt.; es sind fiktive Demo-Preise.",
@@ -2696,7 +2696,7 @@
         },
         "ikon": "",
         "not": {
-          "tr": "Portrelerde yazılı model izni alınır; görseller temsilîdir, içerik kurgusaldır.",
+          "tr": "",
           "en": "Written model releases are obtained for portraits; images are representative and content is fictional.",
           "ar": "نحصل على إذن كتابي من الأشخاص في صور البورتريه؛ الصور تمثيلية والمحتوى افتراضي.",
           "de": "Für Porträts wird eine schriftliche Model-Freigabe eingeholt; Bilder sind repräsentativ und Inhalte sind fiktiv.",
@@ -2870,7 +2870,7 @@
         "baslik": "",
         "metin": "",
         "hakkinda": {
-          "tr": "Bir günü tek albümde anlatan kurgusal fotoğraf evi. Portrelerde yazılı model izni alınır; görseller temsilîdir, içerik kurgusaldır.",
+          "tr": "Bir günü tek albümde anlatan kurgusal fotoğraf evi.",
           "en": "A fictional photo house that tells a day in one album. Written model releases are obtained for portraits; images are representative and content is fictional.",
           "ar": "بيت تصوير افتراضي يروي يومًا كاملًا في ألبوم واحد. نحصل على إذن كتابي من الأشخاص في صور البورتريه؛ الصور تمثيلية والمحتوى افتراضي.",
           "de": "Ein fiktives Fotohaus, das einen Tag in einem Album erzählt. Für Porträts wird eine schriftliche Model-Freigabe eingeholt; Bilder sind repräsentativ und der Inhalt ist fiktiv.",
@@ -2894,7 +2894,7 @@
         },
         "cta_url": "iletisim",
         "rightsText": {
-          "tr": "Tüm hakları saklıdır · Görseller temsilîdir.",
+          "tr": "",
           "en": "All rights reserved · Images are representative.",
           "ar": "جميع الحقوق محفوظة · الصور تمثيلية.",
           "de": "Alle Rechte vorbehalten · Die Bilder sind symbolisch.",
@@ -2975,7 +2975,7 @@
         },
         "nlText": {
           "tr": "Yeni duyurular için e-posta bırakın. Bu demo sitede veri saklanmaz.",
-          "en": "Leave your e-mail for new announcements. No data is stored on this demo site.",
+          "en": "Leave your e-mail for new announcements. No data is stored on this",
           "ar": "اترك بريدك الإلكتروني للإعلانات الجديدة. لا تُحفظ أي بيانات في هذا الموقع التجريبي.",
           "de": "Hinterlassen Sie Ihre E-Mail für neue Ankündigungen. Auf dieser Demo-Website werden keine Daten gespeichert.",
           "ru": "Оставьте e-mail, чтобы получать новые анонсы. На этом демо-сайте данные не сохраняются."
@@ -3379,7 +3379,7 @@
           "ru": "Четыре альбома, один день"
         },
         "metin": {
-          "tr": "Kapağa dokunun; albüm tam ekran açılır, oklarla gezin. Portrelerde yazılı model izni alınır; görseller temsilîdir, içerik kurgusaldır.",
+          "tr": "Kapağa dokunun; albüm tam ekran açılır, oklarla gezin.",
           "en": "Tap a cover; the album opens full screen, browse with the arrows. Written model releases are obtained for portraits; images are representative and content is fictional.",
           "ar": "المس الغلاف؛ يُفتح الألبوم بملء الشاشة وتنقّل بالأسهم. نحصل على إذن كتابي من الأشخاص في صور البورتريه؛ الصور تمثيلية والمحتوى افتراضي.",
           "de": "Tippen Sie auf das Cover; das Album öffnet sich im Vollbild, mit den Pfeilen blättern Sie weiter. Bei Porträts wird eine schriftliche Modelfreigabe eingeholt; die Bilder sind symbolisch, der Inhalt ist fiktiv.",
