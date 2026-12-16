@@ -1,7 +1,7 @@
 {
   "name": "Mira Fotoğraf Evi",
   "short_name": "Mira Fotoğra",
-  "description": "Mira Fotoğraf Evi: portre, aile, ürün ve mekân fotoğrafı; tek sayfada çekim hikâyesi, albümler ve paketler. Demo site; görseller temsilîdir.",
+  "description": "Mira Photo House: portrait, family, product and interior photography; the shoot story, albums and packages on one page.; images are representative.",
   "start_url": "/tr/",
   "scope": "/",
   "display": "standalone",
